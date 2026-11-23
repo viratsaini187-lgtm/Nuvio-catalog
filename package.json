@@ -1,0 +1,27 @@
+{
+  "name": "nuvio-hindi-catalog",
+  "version": "1.0.0",
+  "description": "High-performance Stremio and Nuvio catalog addon and collection generator for Indian Hindi movies, web series, and OTT platforms.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "sync": "node sync_to_nuvio.js"
+  },
+  "keywords": [
+    "nuvio",
+    "stremio",
+    "catalog",
+    "addon",
+    "hindi",
+    "bollywood",
+    "indian-movies",
+    "tmdb"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}

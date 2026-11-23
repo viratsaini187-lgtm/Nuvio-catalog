@@ -1,0 +1,1406 @@
+[
+  {
+    "id": "collection_bollywood_cinema",
+    "title": "🇮🇳 Bollywood Cinema Hub",
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?q=80&w=1600&auto=format&fit=crop",
+    "folders": [
+      {
+        "id": "folder_bolly_trending",
+        "title": "🔥 Trending Movies",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔥",
+        "coverImageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Trending Hindi Movies",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 10,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_trending_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_trending_movies"
+          }
+        ]
+      },
+      {
+        "id": "folder_bolly_latest",
+        "title": "🆕 Latest Theatrical Releases",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎬",
+        "coverImageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Latest Hindi Releases",
+            "sortBy": "primary_release_date.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": "2023-01-01",
+              "releaseDateLte": "2026-11-23",
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 5,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_latest_releases",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_latest_releases"
+          }
+        ]
+      },
+      {
+        "id": "folder_bolly_top_rated",
+        "title": "⭐ All-Time Classics & Top Rated",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "⭐",
+        "coverImageUrl": "https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Top Rated Hindi Classics",
+            "sortBy": "vote_average.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": 7.5,
+              "voteAverageLte": null,
+              "voteCountGte": 100,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_top_rated_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_top_rated_movies"
+          }
+        ]
+      },
+      {
+        "id": "folder_bolly_south_dubbed",
+        "title": "💥 South Hindi Dubbed Hits",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "💥",
+        "coverImageUrl": "https://images.unsplash.com/photo-1574267432553-4b4628081c31?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "South Indian Blockbusters in Hindi",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 40,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_dubbed_hits",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_dubbed_hits"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection_desi_series",
+    "title": "📺 Desi Web Series & Shows",
+    "pinToTop": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?q=80&w=1600&auto=format&fit=crop",
+    "folders": [
+      {
+        "id": "folder_series_trending",
+        "title": "🔥 Trending Web Series",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔥",
+        "coverImageUrl": "https://images.unsplash.com/photo-1578328819058-b69f3a3b0f6b?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Trending Hindi Web Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 5,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_trending_series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_trending_series"
+          }
+        ]
+      },
+      {
+        "id": "folder_series_top_rated",
+        "title": "⭐ Top Rated Indian Shows",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "⭐",
+        "coverImageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Top Rated Hindi Series",
+            "sortBy": "vote_average.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": 7.5,
+              "voteAverageLte": null,
+              "voteCountGte": 20,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_top_rated_series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_top_rated_series"
+          }
+        ]
+      },
+      {
+        "id": "folder_series_crime",
+        "title": "🚨 Crime, Mystery & Underworld",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🚨",
+        "coverImageUrl": "https://images.unsplash.com/photo-1453873531674-215110116639?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hindi Crime Web Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "80",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 8,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_crime_series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_crime_series"
+          }
+        ]
+      },
+      {
+        "id": "folder_series_comedy",
+        "title": "🎭 Comedy & Slice-of-Life",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎭",
+        "coverImageUrl": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hindi Comedy Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "35|18",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 8,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": "series",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_comedy_series",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ],
+        "catalogSources": [
+          {
+            "type": "series",
+            "genre": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "catalogId": "hindi_comedy_series"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection_indian_ott",
+    "title": "📱 Indian OTT Platforms",
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://images.unsplash.com/photo-1524712245354-2c4e5e7121c0?q=80&w=1600&auto=format&fit=crop",
+    "folders": [
+      {
+        "id": "folder_ott_netflix",
+        "title": "🔴 Netflix India",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔴",
+        "coverImageUrl": "https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Netflix Hindi Movies",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "8",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Netflix Hindi Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "8",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_ott_prime",
+        "title": "🔵 Amazon Prime Video",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🔵",
+        "coverImageUrl": "https://images.unsplash.com/photo-1512070679279-8988d32161be?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Prime Video Hindi Movies",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "119",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Prime Video Hindi Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "119",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_ott_hotstar",
+        "title": "🟡 Disney+ Hotstar",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🟡",
+        "coverImageUrl": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hotstar Hindi Movies",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "122",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hotstar Hindi Shows",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "122",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_ott_desi",
+        "title": "🟢 JioCinema, Sony LIV & Zee5",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🟢",
+        "coverImageUrl": "https://images.unsplash.com/photo-1461151304267-38535e780c79?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "JioCinema / Sony LIV / Zee5 Movies",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "220|237|232",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          },
+          {
+            "type": null,
+            "genre": null,
+            "title": "JioCinema / Sony LIV / Zee5 Series",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": null,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": "220|237|232",
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "TV",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection_bolly_genres",
+    "title": "🎭 Bollywood By Genre",
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?q=80&w=1600&auto=format&fit=crop",
+    "folders": [
+      {
+        "id": "folder_genre_comedy",
+        "title": "😂 Comedy Club",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "😂",
+        "coverImageUrl": "https://images.unsplash.com/photo-1514306191717-452ec28c7814?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Bollywood Comedy Classics",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "35",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 25,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_genre_action",
+        "title": "💣 Action & Thrillers",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "💣",
+        "coverImageUrl": "https://images.unsplash.com/photo-1509281373149-e957c6296406?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Bollywood Action & Thrillers",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "28|53",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 20,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_genre_romance",
+        "title": "💖 Romance & Melodies",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "💖",
+        "coverImageUrl": "https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Bollywood Romance & Musicals",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "10749",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 20,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_genre_crime",
+        "title": "🕵️ Crime & Mystery",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🕵️",
+        "coverImageUrl": "https://images.unsplash.com/photo-1453873531674-215110116639?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hindi Crime & Suspense",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "80|9648",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 20,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_genre_horror",
+        "title": "👻 Horror & Supernatural",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "👻",
+        "coverImageUrl": "https://images.unsplash.com/photo-1509248961158-e54f6934749c?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "Hindi Horror & Supernatural",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": "27",
+              "withoutGenres": null,
+              "releaseDateGte": null,
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 10,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection_bolly_superstars",
+    "title": "👑 Bollywood Superstars",
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=1600&auto=format&fit=crop",
+    "folders": [
+      {
+        "id": "folder_star_srk",
+        "title": "👑 Shah Rukh Khan",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "👑",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w780/7eHk78r7eO7JqC421pQ6Y37yX8H.jpg",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_srk_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ]
+      },
+      {
+        "id": "folder_star_salman",
+        "title": "🦁 Salman Khan",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🦁",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w780/kC2Z8uC3eD5mU1wW90O3u7A1E6Q.jpg",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_salman_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ]
+      },
+      {
+        "id": "folder_star_aamir",
+        "title": "🎯 Aamir Khan",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🎯",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w780/9Kz7Z8nC2U4Q5A7X3e1E7wA2P6Q.jpg",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_aamir_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ]
+      },
+      {
+        "id": "folder_star_akshay",
+        "title": "⚡ Akshay Kumar",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "⚡",
+        "coverImageUrl": "https://image.tmdb.org/t/p/w780/qV8k78yA3C1Q4O7X6wA9E2P1Q8H.jpg",
+        "sources": [
+          {
+            "type": "movie",
+            "genre": null,
+            "title": null,
+            "sortBy": null,
+            "tmdbId": null,
+            "addonId": "org.nuvio.indian.hindi.catalogs",
+            "filters": null,
+            "sortHow": null,
+            "provider": "addon",
+            "catalogId": "hindi_akshay_movies",
+            "mediaType": null,
+            "traktListId": null,
+            "tmdbSourceType": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "collection_bolly_decades",
+    "title": "⏳ Decades of Indian Cinema",
+    "pinToTop": false,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "backdropImageUrl": "https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=1600&auto=format&fit=crop",
+    "folders": [
+      {
+        "id": "folder_decade_90s",
+        "title": "📼 1990s Golden Era",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "📼",
+        "coverImageUrl": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "90s Bollywood Hits",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31",
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 15,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_decade_2000s",
+        "title": "✨ 2000s Bollywood Era",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "✨",
+        "coverImageUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "2000s Bollywood Hits",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31",
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 25,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_decade_2010s",
+        "title": "🚀 2010s Blockbusters",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🚀",
+        "coverImageUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "2010s Bollywood Hits",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": "2010-01-01",
+              "releaseDateLte": "2019-12-31",
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 30,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      },
+      {
+        "id": "folder_decade_2020s",
+        "title": "🌟 2020s Modern Cinema",
+        "hideTitle": false,
+        "tileShape": "LANDSCAPE",
+        "coverEmoji": "🌟",
+        "coverImageUrl": "https://images.unsplash.com/photo-1574267432553-4b4628081c31?q=80&w=800&auto=format&fit=crop",
+        "sources": [
+          {
+            "type": null,
+            "genre": null,
+            "title": "2020s Bollywood Hits",
+            "sortBy": "popularity.desc",
+            "tmdbId": null,
+            "addonId": null,
+            "filters": {
+              "withGenres": null,
+              "withoutGenres": null,
+              "releaseDateGte": "2020-01-01",
+              "releaseDateLte": null,
+              "voteAverageGte": null,
+              "voteAverageLte": null,
+              "voteCountGte": 20,
+              "withOriginalLanguage": "hi",
+              "withOriginCountry": "IN",
+              "withKeywords": null,
+              "withoutKeywords": null,
+              "withCompanies": null,
+              "withoutCompanies": null,
+              "withNetworks": null,
+              "year": null,
+              "watchRegion": "IN",
+              "withWatchProviders": null,
+              "withoutWatchProviders": null
+            },
+            "sortHow": null,
+            "provider": "tmdb",
+            "catalogId": null,
+            "mediaType": "MOVIE",
+            "traktListId": null,
+            "tmdbSourceType": "DISCOVER"
+          }
+        ]
+      }
+    ]
+  }
+]

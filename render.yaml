@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: nuvio-hindi-catalog
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: TMDB_API_KEY
+        value: 8a5045b3c3f30dc69fd10f2083513137

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuvio Hindi Catalog & Collections</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --card-bg: rgba(22, 27, 34, 0.85);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --primary: #e50914;
+      --primary-hover: #ff1e27;
+      --accent: #ff9900;
+      --text: #f0f6fc;
+      --text-muted: #8b949e;
+      --success: #238636;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      background-image: 
+        radial-gradient(circle at 10% 20%, rgba(229, 9, 20, 0.12) 0%, transparent 40%),
+        radial-gradient(circle at 90% 80%, rgba(255, 153, 0, 0.10) 0%, transparent 40%);
+      padding-bottom: 60px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 30px 20px;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 25px;
+      border-bottom: 1px solid var(--card-border);
+      margin-bottom: 30px;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo-badge {
+      background: linear-gradient(135deg, #e50914, #ff5e62);
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .status-badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(35, 134, 54, 0.2);
+      border: 1px solid rgba(35, 134, 54, 0.4);
+      color: #3fb950;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background-color: #3fb950;
+      border-radius: 50%;
+      box-shadow: 0 0 10px #3fb950;
+    }
+
+    .hero-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      backdrop-filter: blur(12px);
+      border-radius: 18px;
+      padding: 28px;
+      margin-bottom: 35px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .manifest-box {
+      display: flex;
+      align-items: center;
+      background: rgba(11, 14, 20, 0.8);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin: 18px 0;
+      gap: 12px;
+    }
+
+    .manifest-input {
+      background: transparent;
+      border: none;
+      color: #58a6ff;
+      font-size: 15px;
+      flex: 1;
+      font-family: monospace;
+      outline: none;
+    }
+
+    .action-btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 15px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), var(--primary-hover));
+      color: #fff;
+      box-shadow: 0 4px 14px rgba(229, 9, 20, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(229, 9, 20, 0.5);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.08);
+      color: var(--text);
+      border: 1px solid var(--card-border);
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.14);
+      transform: translateY(-2px);
+    }
+
+    .btn-accent {
+      background: linear-gradient(135deg, #f08804, #ff9900);
+      color: #111;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(255, 153, 0, 0.35);
+    }
+
+    .btn-accent:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(255, 153, 0, 0.5);
+    }
+
+    .catalog-section-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 20px;
+    }
+
+    .catalog-section-title h2 {
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .catalog-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .pill {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid var(--card-border);
+      color: var(--text-muted);
+      padding: 9px 16px;
+      border-radius: 25px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .pill:hover {
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.12);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+
+    .pill.active {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+      box-shadow: 0 4px 12px rgba(229, 9, 20, 0.3);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 20px;
+    }
+
+    .media-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      overflow: hidden;
+      transition: all 0.25s ease;
+      position: relative;
+    }
+
+    .media-card:hover {
+      transform: translateY(-6px) scale(1.02);
+      border-color: rgba(229, 9, 20, 0.5);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .poster-box {
+      width: 100%;
+      aspect-ratio: 2 / 3;
+      background: #1a1e27;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .poster-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .rating-badge {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(6px);
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #ffd700;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .card-info {
+      padding: 12px;
+    }
+
+    .card-title {
+      font-size: 14px;
+      font-weight: 600;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      margin-bottom: 4px;
+    }
+
+    .card-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .loading {
+      text-align: center;
+      padding: 50px 0;
+      color: var(--text-muted);
+      grid-column: 1 / -1;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #238636;
+      color: #fff;
+      padding: 14px 22px;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+      font-weight: 600;
+      font-size: 14px;
+      display: none;
+      z-index: 1000;
+      animation: fadeIn 0.3s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-area">
+        <div class="logo-badge">🇮🇳</div>
+        <div>
+          <h1>Nuvio Desi Cinema & Shows</h1>
+          <p class="subtitle">Complete Indian Hindi Movies, Web Series & OTT Hub for Nuvio</p>
+        </div>
+      </div>
+      <div class="status-badge" id="hostStatusBadge">
+        <div class="status-dot"></div>
+        Server Online (Port 7077)
+      </div>
+    </header>
+
+    <div class="hero-card">
+      <h2 style="font-size: 18px; margin-bottom: 8px;">🚀 Connect to Nuvio Desktop App</h2>
+      <p style="font-size: 14px; color: var(--text-muted); margin-bottom: 12px;">
+        Use this manifest URL to integrate 28+ Indian Hindi catalogs directly into Nuvio, or click <b>1-Click Sync to Nuvio</b> to automatically install everything!
+      </p>
+
+      <div class="manifest-box">
+        <span style="font-size: 14px; color: var(--text-muted);">Addon URL:</span>
+        <input type="text" id="manifestUrl" class="manifest-input" value="http://127.0.0.1:7077/manifest.json" readonly>
+        <button class="btn btn-secondary" onclick="copyManifest()" style="padding: 8px 16px;">📋 Copy</button>
+      </div>
+
+      <div class="action-btn-row">
+        <button class="btn btn-primary" onclick="syncToNuvio()">⚡ 1-Click Sync to Nuvio</button>
+        <a href="stremio://127.0.0.1:7077/manifest.json" id="openNuvioLink" class="btn btn-secondary">🚀 Open in Nuvio / Stremio</a>
+        <a href="/nuvio_hindi_collections.json" download class="btn btn-accent">📥 Download Collections JSON</a>
+      </div>
+    </div>
+
+    <div class="catalog-section-title">
+      <h2>🎬 Explore Indian Hindi Catalogs (28 Categories)</h2>
+      <span id="activeCatalogDesc" style="font-size: 13px; color: var(--text-muted);"></span>
+    </div>
+
+    <div class="catalog-pills" id="pillsContainer">
+      <!-- Injected by JavaScript -->
+    </div>
+
+    <div class="grid" id="mediaGrid">
+      <div class="loading">Loading catalog previews...</div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    let catalogs = [];
+    let currentCatalogId = "hindi_trending_movies";
+
+    function showToast(msg, isSuccess = true) {
+      const t = document.getElementById("toast");
+      t.innerText = msg;
+      t.style.background = isSuccess ? "#238636" : "#da3633";
+      t.style.display = "block";
+      setTimeout(() => { t.style.display = "none"; }, 4000);
+    }
+
+    function copyManifest() {
+      const input = document.getElementById("manifestUrl");
+      input.select();
+      navigator.clipboard.writeText(input.value);
+      showToast("✔ Manifest URL copied to clipboard!");
+    }
+
+    async function syncToNuvio() {
+      try {
+        showToast("Synchronizing with Nuvio...", true);
+        const res = await fetch("/api/install-nuvio", { method: "POST" });
+        const data = await res.json();
+        if (data.success) {
+          showToast("🎉 " + data.message + " Restart Nuvio to enjoy!");
+        } else {
+          showToast("❌ " + (data.error || "Sync failed"), false);
+        }
+      } catch (err) {
+        showToast("❌ Sync error: " + err.message, false);
+      }
+    }
+
+    async function loadCatalogs() {
+      // Dynamically adapt manifest URL to the current host (works locally and on Render)
+      const currentOrigin = window.location.origin;
+      const manifestFullUrl = currentOrigin + "/manifest.json";
+      const manifestInput = document.getElementById("manifestUrl");
+      if (manifestInput) manifestInput.value = manifestFullUrl;
+
+      const openLink = document.getElementById("openNuvioLink");
+      if (openLink) {
+        openLink.href = manifestFullUrl.replace(/^http/, "stremio");
+      }
+
+      const statusBadge = document.getElementById("hostStatusBadge");
+      if (statusBadge) {
+        const isRender = window.location.hostname.includes("onrender.com");
+        statusBadge.innerHTML = `<div class="status-dot"></div> ${isRender ? 'Render Cloud (Active)' : 'Local Server (Active)'}`;
+      }
+
+      try {
+        const res = await fetch("/api/catalogs");
+        const data = await res.json();
+        catalogs = data.catalogs;
+
+        const pills = document.getElementById("pillsContainer");
+        pills.innerHTML = catalogs.map(c => `
+          <button class="pill ${c.id === currentCatalogId ? 'active' : ''}" onclick="selectCatalog('${c.id}')">
+            ${c.name}
+          </button>
+        `).join("");
+
+        loadCatalogPreview(currentCatalogId);
+      } catch (e) {
+        console.error("Failed to load catalogs:", e);
+      }
+    }
+
+    async function selectCatalog(id) {
+      currentCatalogId = id;
+      document.querySelectorAll(".pill").forEach(p => {
+        p.classList.toggle("active", p.innerText.includes(catalogs.find(c => c.id === id)?.name || ""));
+      });
+      loadCatalogPreview(id);
+    }
+
+    async function loadCatalogPreview(id) {
+      const cat = catalogs.find(c => c.id === id);
+      if (cat) {
+        document.getElementById("activeCatalogDesc").innerText = cat.description;
+      }
+
+      const grid = document.getElementById("mediaGrid");
+      grid.innerHTML = '<div class="loading">Fetching titles from TMDB...</div>';
+
+      try {
+        const res = await fetch(`/api/preview/${id}`);
+        const data = await res.json();
+        const metas = data.metas || [];
+
+        if (metas.length === 0) {
+          grid.innerHTML = '<div class="loading">No titles found in this category.</div>';
+          return;
+        }
+
+        grid.innerHTML = metas.map(m => `
+          <div class="media-card">
+            <div class="poster-box">
+              <img src="${m.poster || 'https://via.placeholder.com/300x450?text=No+Poster'}" alt="${m.name}" class="poster-img" loading="lazy">
+              ${m.imdbRating ? `<div class="rating-badge">★ ${m.imdbRating}</div>` : ''}
+            </div>
+            <div class="card-info">
+              <div class="card-title" title="${m.name}">${m.name}</div>
+              <div class="card-meta">
+                <span>${m.releaseInfo || m.year || ''}</span>
+                <span>${m.type === 'series' ? 'TV Series' : 'Movie'}</span>
+              </div>
+            </div>
+          </div>
+        `).join("");
+      } catch (err) {
+        grid.innerHTML = `<div class="loading" style="color: #ff5e62;">Failed to load preview: ${err.message}</div>`;
+      }
+    }
+
+    window.onload = loadCatalogs;
+  </script>
+</body>
+</html>
